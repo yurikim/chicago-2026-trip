@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chicago Trip 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Chicago Trip 2026</h1>
+    <p class="subtitle">June 24&ndash;26, 2026</p>
+  </header>
+
+  <nav class="controls">
+    <div class="view-tabs">
+      <button class="tab-btn active" data-view="itinerary">Itinerary</button>
+      <button class="tab-btn" data-view="all-options">Browse All Options</button>
+    </div>
+
+    <div id="day-select-wrap" class="day-select-wrap">
+      <label for="day-select">Day:</label>
+      <select id="day-select"></select>
+    </div>
+
+    <button id="expand-toggle" class="expand-toggle">Expand all</button>
+  </nav>
+
+  <main id="content">
+    <section id="itinerary-view"></section>
+    <section id="all-options-view" hidden></section>
+  </main>
+
+  <footer class="footer">
+    <p>Tap any place to see details &mdash; tap "Menu" to see prices. Have suggestions? Edit the underlying sheet or open an issue on the repo.</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
